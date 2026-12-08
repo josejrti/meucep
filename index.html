@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeuCEP</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+    <script defer src="scripts/script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Meu<strong>CEP</strong></h1>
+    </header>
+    <section class="container">
+        <div class="buttons-box">
+            <button onclick="buscaPorEndereco()" id="buscaen">Busca via Endereço</button>
+            <button onclick="buscaPorCEP()">Busca via CEP</button>
+        </div>
+        <div class="cards-box">
+            <div class="card-1">
+                <select name="uf" id="uf">
+                    <option value="">Estado</option>
+                    <option value="ac">AC</option>
+                    <option value="al">AL</option>
+                    <option value="ap">AP</option>
+                    <option value="am">AM</option>
+                    <option value="ba">BA</option>
+                    <option value="ce">CE</option>
+                    <option value="df">DF</option>
+                    <option value="es">ES</option>
+                    <option value="go">GO</option>
+                    <option value="ma">MA</option>
+                    <option value="mt">MT</option>
+                    <option value="ms">MS</option>
+                    <option value="mg">MG</option>
+                    <option value="pa">PA</option>
+                    <option value="pb">PB</option>
+                    <option value="pr">PR</option>
+                    <option value="pe">PE</option>
+                    <option value="pi">PI</option>
+                    <option value="rj">RJ</option>
+                    <option value="rn">RN</option>
+                    <option value="rs">RS</option>
+                    <option value="ro">RO</option>
+                    <option value="rr">RR</option>
+                    <option value="sc">SC</option>
+                    <option value="sp">SP</option>
+                    <option value="se">SE</option>
+                    <option value="to">TO</option>
+                </select>
+                <input type="text" name="cidade" id="cidade" placeholder="Digite a cidade" required>
+                <input type="text" name="logradouro" id="logradouro" placeholder="Digite a Rua, Avenida, Praça... (Opcional)">
+                <button type="" id="buscarcep">Buscar</button>
+            </div>
+            <div class="card-2">
+                <input type="text" name="cep" id="cep" required placeholder="Digite o CEP (8 Digitos)">
+                <button type="" id="buscar">Buscar</button>
+            </div>
+        </div>
+        <div class="welcome-box">
+            <p>Meu<strong>CEP</strong> é a melhor maneira para encontrar um CEP a partir de um endereço.</p>
+            <p>ou encontrar um endereço a partir de um CEP.</p>
+            <p>Cobrimos todo o Brasil.</p>
+        </div>
+    </section>
+    <section class="section-result">
+        <div>
+            <p id="mensagem"></p>
+        </div>
+        <div>
+            <div class="result-box" id="resultado"></div>
+        </div>
+        <div class="map-location"></div>
+        <div id="mapa" style="height: 500px; width: 90%;"></div>
+    </section>
+    <footer>
+        <p>Desenvolvido por José Júnior - 2027</p>
+    </footer>
+</body>
+</html>

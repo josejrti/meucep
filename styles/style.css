@@ -1,0 +1,308 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+body {
+    background-color:rgb(29, 29, 29);
+    color:rgb(235, 235, 235);
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+header {
+    padding-top:10px;
+    padding-bottom:10px;
+    background-color:rgb(44, 44, 44);
+    text-align: center;
+    border-bottom:solid 1px rgb(66, 66, 66);
+}
+
+header h1 {
+    font-size:1rem;
+    letter-spacing: 3px;
+}
+
+header h1 strong {
+    color:rgb(1, 178, 209);
+}
+
+.container {
+    display:flex;
+    flex-direction: column;
+    justify-items: flex-start;
+    align-items: center;
+    padding-top:30px;
+    padding-bottom:30px;
+}
+
+.cards-box .card-1, .cards-box .card-2{
+    background-color: rgb(34, 34, 34);
+    border-radius:10px;
+    padding:20px;
+    margin:10px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.card-1 input {
+    height:40px;
+    width:270px;
+    border-radius:10px;
+    padding:5px;
+    background-color: rgb(34, 34, 34);
+    border:1px solid rgb(145, 144, 144);
+    color:white;
+    margin-right:10px;
+}
+
+.card-2 input {
+    height:40px;
+    width:480px;
+    border-radius:10px;
+    padding:5px;
+    background-color: rgb(34, 34, 34);
+    border:1px solid rgb(145, 144, 144);
+    color:white;
+    margin-right:10px;
+}
+
+.cards-box .card-2 {
+    display: none;
+}
+
+.card-1 select {
+    height:40px;
+    border-radius:10px;
+    border:none;
+    padding:5px;
+    background-color: rgb(34, 34, 34);
+    border:1px solid rgb(145, 144, 144);
+    color:white;
+    margin-right:10px;
+}
+
+#cep::placeholder {
+    color:rgb(255, 255, 255);
+}
+
+#cidade::placeholder {
+    color:rgb(255, 255, 255);
+}
+
+#logradouro::placeholder {
+    color: rgb(255, 255, 255);
+}
+
+.container .buttons-box {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    width:100%;
+}
+
+.buttons-box button {
+    cursor:pointer;
+    font-size:0.8rem;
+    font-weight:bold;
+    text-transform: uppercase;
+    border:none;
+    width:250px;
+    height:30px;
+    background-color:rgb(49, 49, 49);
+    border-radius: 10px;
+    color:white;
+}
+
+#buscaen {
+    margin-right:20px;
+}
+
+.card-1 button {
+    border:none;
+    width:100px;
+    height:40px;
+    background-color:rgb(49, 49, 49);
+    color:white;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 10px;
+    font-size:0.8rem;
+    cursor: pointer;
+}
+
+.card-2 button {
+    border:none;
+    width:250px;
+    height:40px;
+    background-color:rgb(49, 49, 49);
+    color:white;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-radius: 10px;
+    font-size:0.8rem;
+    cursor: pointer;
+}
+
+.welcome-box {
+    width:100%;
+    border-radius:10px;
+    padding:20px;
+}
+
+.welcome-box p {
+    font-size: 1.2rem;
+    text-align: center;
+    padding-bottom:10px;
+}
+
+.welcome-box p strong{
+    color:rgb(1, 178, 209);
+}
+
+.section-result {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width:100%;
+}
+
+.section-result .result-box {
+    display: flex;
+    flex-direction: column;
+    display: none;
+    padding-left: 100px;
+    padding-right: 100px;
+    text-align: left;
+}
+.result-box p {
+    background-color: rgb(34, 34, 34);
+    border-radius:10px;
+    margin-bottom:10px;
+    padding:10px;
+    text-align: left;
+}
+
+.section-result #mensagem {
+    padding-top:10px;
+    font-size:1rem;
+    text-align:center;
+    display: none;
+}
+
+
+#resultado span strong {
+    border-left:10px solid rgb(58, 58, 58);
+    padding-left:5px;
+}
+
+#mapa {
+    display: none;
+    border-radius:10px;
+}
+
+.map-location p {
+    font-size:1rem;
+    text-transform: uppercase;
+    margin-top:20px;
+}
+
+footer {
+    padding:30px;
+}
+footer p {
+    text-align: center;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+@media (max-width: 810px) {
+    .cards-box {
+        display: flex;
+        flex-direction: column;
+
+    }
+    .cards-box .card-1, .cards-box .card-2{
+        flex-direction: column;
+        width:540px;
+    }
+    .card-1 input {
+        height:40px;
+        width:100%;
+        padding:5px;
+        margin-right:10px;
+    }
+
+    .card-2 input {
+        height:40px;
+        width:100%;
+        padding:5px;
+        margin-right:10px;
+    }
+
+    .card-1 button {
+        width:100%;
+        height:40px;
+        font-size:0.8rem;
+    }
+
+    .card-2 button {
+        width:100%;
+        height:40px;
+        font-size:0.8rem;
+    }
+    .welcome-box p {
+        font-size: 0.9rem;
+    }
+
+}
+
+@media (max-width: 560px) {
+    .container {
+        padding:10px;
+    }
+
+    .cards-box {
+        display: flex;
+        flex-direction: column;
+        padding:10px;
+
+    }
+    .cards-box .card-1, .cards-box .card-2{
+        flex-direction: column;
+        width:540px;
+    }
+    .card-1 input {
+        height:40px;
+        width:100%;
+        padding:5px;
+        margin-right:10px;
+    }
+
+    .card-2 input {
+        height:40px;
+        width:100%;
+        padding:5px;
+        margin-right:10px;
+    }
+
+    .card-1 button {
+        width:100%;
+        height:40px;
+        font-size:0.8rem;
+    }
+
+    .card-2 button {
+        width:100%;
+        height:40px;
+        font-size:0.8rem;
+    }
+
+    .welcome-box p {
+        font-size: 0.7rem;
+    }
+}
