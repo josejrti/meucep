@@ -20,12 +20,14 @@ function buscaPorEndereco(){
     elementoCard1.style.display = "flex";
     elementoCard2.style.display = "none";
     elementoWelcomeBox.style.display = "none";
+    elementoMensagem.textContent = "";
 }
 
 function buscaPorCEP(){
     elementoCard1.style.display = "none";
     elementoCard2.style.display = "flex";
     elementoWelcomeBox.style.display = "none";
+    elementoMensagem.textContent = "";
 }
 
 elementoButton.addEventListener("click", async function() {
