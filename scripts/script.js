@@ -81,7 +81,7 @@ elementoButton.addEventListener("click", async function() {
         } else{
             elementoResultado.innerHTML = `
             <p>O Cep <strong>${dados.cep}</strong> pertence a cidade de <strong>${dados.localidade} ${dados.estado} (${dados.uf})</strong>,
-            na região <strong>${dados.regiao}</strong> do <strong> Brasil</strong>, DDD <strong>${dados.ddd}</strong>.
+            na região <strong>${dados.regiao}</strong> do <strong> Brasil</strong>.
             </p>
         `;
             elementoMapLocation.innerHTML = `<p>Veja <strong>${dados.localidade} ${dados.estado} (${dados.uf})</strong> no mapa:<p>`;
