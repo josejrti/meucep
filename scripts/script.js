@@ -196,12 +196,22 @@ elementoButtonBuscarCep.addEventListener("click", async function() {
             }
 
             elementoMensagem.textContent = "";
-            elementoResultado.innerHTML = `
-                <p><strong>${dados[0].cep}</strong> é o CEP da Cidade de <strong>${dados[0].localidade} 
-                ${dados[0].estado} (${dados[0].uf})</strong> na região <strong>${dados[0].regiao}</strong> do Brasil.
-                </p>
-            `;
-            elementoMapLocation.innerHTML = `<p>Veja <strong>${dados[0].localidade} ${dados[0].estado} (${dados[0].uf})</strong> no mapa:<p>`;
+            if (dados[0].logradouro === ""){
+                elementoResultado.innerHTML = `
+                    <p><strong>${dados[0].cep}</strong> é o CEP da Cidade de <strong>${dados[0].localidade} 
+                    ${dados[0].estado} (${dados[0].uf})</strong> na região <strong>${dados[0].regiao}</strong> do Brasil.
+                    </p>
+                `;
+                elementoMapLocation.innerHTML = `<p>Veja <strong>${dados[0].localidade} ${dados[0].estado} (${dados[0].uf})</strong> no mapa:<p>`;
+            } else {
+                elementoResultado.innerHTML = `
+                    <p>A Cidade de <strong>${dados[0].localidade}</strong> não tem um CEP único, ela conta com CEP por logradouro,
+                    por exemplo <strong>${dados[0].cep} </strong> é o CEP do logradouro <strong>${dados[0].logradouro} ${dados[0].complemento}</strong> 
+                    no bairro <strong>${dados[0].bairro}. Se quiser um logradouro especifico adicione o seu nome na busca</strong>.
+                    </p>
+                `;
+                elementoMapLocation.innerHTML = `<p>Veja <strong>${dados[0].logradouro} ${dados[0].complemento}</strong> no mapa:<p>`;
+            }
             try {
                 await mostrarNoMapa(dados[0]);
             } catch (erroMapa) {

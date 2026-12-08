@@ -70,7 +70,7 @@ header h1 strong {
     margin-right:10px;
 }
 
-.cards-box .card-2 {
+.cards-box .card-2, .cards-box .card-1 {
     display: none;
 }
 
@@ -187,10 +187,9 @@ header h1 strong {
 }
 
 .section-result #mensagem {
-    padding-top:10px;
     font-size:1rem;
     text-align:center;
-    display: none;
+    font-weight: bold;
 }
 
 
