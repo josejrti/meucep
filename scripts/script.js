@@ -251,6 +251,7 @@ async function mostrarNoMapa(dados) {
     if (coordenadas.length === 0) {
         elementoMensagem.textContent = "Endereço encontrado, mapa indisponível.";
         elementoMapa.style.display = "none";
+        elementoMapLocation.style.display = "none";
         return;
     }
 
