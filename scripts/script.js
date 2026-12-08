@@ -19,6 +19,7 @@ let marcador = null;
 function buscaPorEndereco(){
     elementoCard1.style.display = "flex";
     elementoCard2.style.display = "none";
+    elementoWelcomeBox.style.display = "none";
 }
 
 function buscaPorCEP(){
