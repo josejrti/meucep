@@ -102,7 +102,6 @@ header h1 strong {
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: center;
-    width:100%;
 }
 
 .buttons-box button {
@@ -269,12 +268,29 @@ footer p {
     .cards-box {
         display: flex;
         flex-direction: column;
-        padding:10px;
+        justify-content: center;
+        align-items: center;
+        width:100%;
 
+    }
+    .container .buttons-box {
+        display: flex;
+        flex-direction: column;
+        width:100%;
+    }  
+
+    .buttons-box button {
+        font-size:0.8rem;
+        width:100%;
+        height:30px;
+        margin-top:10px;
+    }
+    #buscaen {
+        margin-right:0;
     }
     .cards-box .card-1, .cards-box .card-2{
         flex-direction: column;
-        width:540px;
+        width:100%;
     }
     .card-1 input {
         height:40px;
@@ -303,6 +319,6 @@ footer p {
     }
 
     .welcome-box p {
-        font-size: 0.7rem;
+        font-size: 1rem;
     }
 }
